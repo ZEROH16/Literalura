@@ -57,7 +57,7 @@ public class Principal {
                     System.out.println("Encerrando a LiterAlura!");
                     running = false;
                 }
-                default -> System.out.println("Opção inválida!");
+                default -> System.out.println("Opção invalida!");
             }
         }
     }
